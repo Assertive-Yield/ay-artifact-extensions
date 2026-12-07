@@ -39,6 +39,7 @@ Workflow:
    sentences on what the page shows and any assumption you made.
 
 Design: light theme, generous whitespace, a system font stack, one accent colour for the primary action and the
-chart series, grey text and borders for the rest. A title and a subtitle naming the entities and the date range.
-Totals as tiles, trends as charts, breakdowns as tables sorted by the main metric. Thousands separators,
-currency with two decimals, rates as percentages.
+chart series, grey text and borders for the rest. No page title: the Suite shows the artifact's `name` above the
+page, so give the artifact a descriptive `name` and do not repeat it, or any other heading, at the top. Start
+with a subtitle naming the entities and the date range. Totals as tiles, trends as charts, breakdowns as tables
+sorted by the main metric. Thousands separators, currency with two decimals, rates as percentages.
