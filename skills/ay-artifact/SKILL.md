@@ -58,7 +58,7 @@ every state of that query:
 ## Start from the skeleton
 
 `references/skeleton/` holds `page.html`, `page.css` and `page.js`: a
-title and date controls, a totals row, an SVG trend chart and a sorted breakdown table. Copy the directory to a
+subtitle and date controls, a totals row, an SVG trend chart and a sorted breakdown table. Copy the directory to a
 work folder and edit it; do not write a page from a blank file. The skeleton already does what every page must:
 
 - a generation counter so a response or progress report for older filters is dropped;
@@ -99,9 +99,11 @@ Playwright is optional: the html files open in any browser.
 
 Light theme, generous whitespace, a system font stack, one accent colour for the primary action and the chart
 series, grey text and borders for everything else. No gradients, custom fonts, emoji or decorative imagery.
-Start with a title and a subtitle naming the entities and the date range the numbers cover. Totals as tiles,
-trends as charts, breakdowns as tables sorted by the main metric. Thousands separators, currency with two
-decimals, rates as percentages. Theme changes go through the css variables on `:root`.
+No page title: the Suite shows the artifact's `name` above the page, so give the artifact a descriptive `name`
+and do not repeat it, or any other heading, at the top of the page. Start with a subtitle naming the entities
+and the date range the numbers cover. Totals as tiles, trends as charts, breakdowns as tables sorted by the main
+metric. Thousands separators, currency with two decimals, rates as percentages. Theme changes go through the css
+variables on `:root`.
 
 ## Pitfalls
 
